@@ -1,0 +1,551 @@
+
+# Continue writing the HTML body content
+body_part1 = '''
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo">
+            <i class="fas fa-utensils"></i>
+            <span>තෙම්පරාදුව</span> | Themparaduwa
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" data-si="මුල් පිටුව" data-en="Home">Home</a></li>
+            <li><a href="#about" data-si="අපි ගැන" data-en="About">About</a></li>
+            <li><a href="#menu" data-si="මෙනුව" data-en="Menu">Menu</a></li>
+            <li><a href="#catering" data-si="කේටරිං" data-en="Catering">Catering</a></li>
+            <li><a href="#gallery" data-si="ගැලරිය" data-en="Gallery">Gallery</a></li>
+            <li><a href="#order" data-si="ඇණවුම්" data-en="Order">Order</a></li>
+            <li><a href="#contact" data-si="සම්බන්ධතා" data-en="Contact">Contact</a></li>
+            <li>
+                <button class="lang-switch" onclick="toggleLanguage()">
+                    <i class="fas fa-globe"></i>
+                    <span id="langLabel">English</span>
+                </button>
+            </li>
+        </ul>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge" data-si="ශ්‍රී ලාංකික ගෘහස්ථ ආහාර" data-en="SRI LANKAN HOMEMADE FOOD">SRI LANKAN HOMEMADE FOOD</div>
+            <h1>
+                <span class="sinhala" data-si="තෙම්පරාදුව">තෙම්පරාදුව</span>
+                | Themparaduwa
+            </h1>
+            <p class="hero-tagline si" data-si="රසට කන්න ආස ඔබ වෙනුවෙන්ම">රසට කන්න ආස ඔබ වෙනුවෙන්ම</p>
+            <p class="hero-tagline" data-si="ආදරයෙන් සාදන ලද රසවත් ශ්‍රී ලාංකික ගෘහස්ථ රසයන්" data-en="Delicious homemade Sri Lankan flavors made with love">Delicious homemade Sri Lankan flavors made with love</p>
+            <div class="hero-divider"></div>
+            <div class="hero-buttons">
+                <a href="https://wa.me/94725018517" class="btn btn-primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-si="WhatsApp ඇණවුම" data-en="WhatsApp Order">WhatsApp Order</span>
+                </a>
+                <a href="tel:+94725018517" class="btn btn-gold">
+                    <i class="fas fa-phone"></i>
+                    <span data-si="දැන්ම අමතන්න" data-en="Call Now">Call Now</span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header fade-in">
+            <span class="section-label" data-si="අපි ගැන දැනගන්න" data-en="ABOUT US">ABOUT US</span>
+            <h2 class="section-title">
+                <span class="si" data-si="අපි ගැන">අපි ගැන</span>
+                About Us
+            </h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="about-grid fade-in">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" alt="Sri Lankan Food" id="aboutImage">
+            </div>
+            <div class="about-content">
+                <h3 data-si="ශ්‍රී ලාංකික ගෘහස්ථ ආහාරයේ සැබෑ රසය" data-en="The True Taste of Sri Lankan Homemade Food">The True Taste of Sri Lankan Homemade Food</h3>
+                <p data-si="තෙම්පරාදුව යනු ශ්‍රී ලාංකික ගෘහස්ථ ආහාරවල සැබෑ රසය ඔබ වෙත ගෙන එන සම්ප්‍රදායික ආහාර ව්‍යාපාරයකි. අපගේ සියලුම ආහාර තත්ත්වයෙන් උසස්, ජීවනීය සහ රසවත් ලෙස සකස් කර ඇත." data-en="Themparaduwa is a traditional food business that brings you the authentic taste of Sri Lankan homemade cuisine. All our food is prepared with premium quality, freshness, and rich flavors.">
+                    Themparaduwa is a traditional food business that brings you the authentic taste of Sri Lankan homemade cuisine. All our food is prepared with premium quality, freshness, and rich flavors.
+                </p>
+                <p data-si="අපි අපගේ සියලුම ආහාර සඳහා නවීනතම සහ ජීවනීයම අමුද්‍රව්‍ය භාවිතා කරමු. අපගේ සියලුම ආහාර පිසීමේ ක්‍රියාවලිය පිරිසිදු සහ සනීපාරක්ෂක වේ." data-en="We use only the freshest and finest ingredients for all our food. Our entire cooking process is clean and hygienic.">
+                    We use only the freshest and finest ingredients for all our food. Our entire cooking process is clean and hygienic.
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                        <div class="feature-text">
+                            <h4 data-si="ජීවනීය අමුද්‍රව්‍ය" data-en="Fresh Ingredients">Fresh Ingredients</h4>
+                            <p data-si="සෑම දිනකම නව අමුද්‍රව්‍ය" data-en="Daily fresh produce">Daily fresh produce</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="feature-text">
+                            <h4 data-si="පිරිසිදු පිසීම" data-en="Hygienic Preparation">Hygienic Preparation</h4>
+                            <p data-si="සනීපාරක්ෂක ක්‍රමවේද" data-en="Clean processes">Clean processes</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-star"></i></div>
+                        <div class="feature-text">
+                            <h4 data-si="උසස් රසය" data-en="Premium Taste">Premium Taste</h4>
+                            <p data-si="සම්ප්‍රදායික රසයන්" data-en="Traditional flavors">Traditional flavors</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-calendar-check"></i></div>
+                        <div class="feature-text">
+                            <h4 data-si="කේටරිං සේවා" data-en="Catering Services">Catering Services</h4>
+                            <p data-si="සියලු උත්සව සඳහා" data-en="For all events">For all events</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="section-header fade-in">
+            <span class="section-label" data-si="අපගේ මෙනුව" data-en="OUR MENU">OUR MENU</span>
+            <h2 class="section-title">
+                <span class="si" data-si="අපගේ මෙනුව">අපගේ මෙනුව</span>
+                Our Menu
+            </h2>
+            <p class="section-subtitle" data-si="අපගේ රසවත් ආහාර එකතුව බලන්න" data-en="Explore our delicious food collection">Explore our delicious food collection</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="menu-categories fade-in">
+            <button class="menu-category-btn active" data-category="all" data-si="සියලුම" data-en="All">All</button>
+            <button class="menu-category-btn" data-category="paste" data-si="චිලි පෙස්ටි" data-en="Chili Paste">Chili Paste</button>
+            <button class="menu-category-btn" data-category="cutlet" data-si="කට්ලට්" data-en="Cutlets">Cutlets</button>
+            <button class="menu-category-btn" data-category="roll" data-si="රෝල්ස්" data-en="Rolls">Rolls</button>
+            <button class="menu-category-btn" data-category="sandwich" data-si="සැන්විච්" data-en="Sandwiches">Sandwiches</button>
+        </div>
+        <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <!-- Catering Section -->
+    <section class="catering" id="catering">
+        <div class="catering-content fade-in">
+            <span class="section-label" data-si="කේටරිං" data-en="CATERING">CATERING</span>
+            <h2 data-si="සියළුම උත්සව අවස්ථාවන් සඳහා කෑම ඔඩර් බාර ගනු ලැබේ" data-en="We accept food orders for all kinds of events and special occasions.">
+                We accept food orders for all kinds of events and special occasions.
+            </h2>
+            <p data-si="විවාහ මංගල්‍ය, උපන්දින සාද, ආගමික උත්සව සහ වෙනත් සියලුම විශේෂ අවස්ථාවන් සඳහා අපගේ ආහාර සේවාවන් ලබා දෙමු." data-en="We provide our food services for weddings, birthday parties, religious festivals, and all other special occasions.">
+                We provide our food services for weddings, birthday parties, religious festivals, and all other special occasions.
+            </p>
+            <div class="catering-features">
+                <div class="catering-feature">
+                    <i class="fas fa-heart"></i>
+                    <h4 data-si="විවාහ මංගල්‍ය" data-en="Weddings">Weddings</h4>
+                    <p data-si="ඔබගේ විශේෂ දිනය සඳහා" data-en="For your special day">For your special day</p>
+                </div>
+                <div class="catering-feature">
+                    <i class="fas fa-birthday-cake"></i>
+                    <h4 data-si="උපන්දින සාද" data-en="Birthday Parties">Birthday Parties</h4>
+                    <p data-si="සතුටුම මතක සඳහා" data-en="For happy memories">For happy memories</p>
+                </div>
+                <div class="catering-feature">
+                    <i class="fas fa-users"></i>
+                    <h4 data-si="වෙනත් උත්සව" data-en="Other Events">Other Events</h4>
+                    <p data-si="සියලුම අවස්ථාවන්ට" data-en="For all occasions">For all occasions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="section-header fade-in">
+            <span class="section-label" data-si="ගැලරිය" data-en="GALLERY">GALLERY</span>
+            <h2 class="section-title">
+                <span class="si" data-si="අපගේ ගැලරිය">අපගේ ගැලරිය</span>
+                Our Gallery
+            </h2>
+            <p class="section-subtitle" data-si="අපගේ රසවත් ආහාර රූප බලන්න" data-en="View our delicious food images">View our delicious food images</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order" id="order">
+        <div class="section-header fade-in">
+            <span class="section-label" data-si="මාර්ගගත ඇණවුම" data-en="ONLINE ORDER">ONLINE ORDER</span>
+            <h2 class="section-title">
+                <span class="si" data-si="ඔබගේ ඇණවුම යොමු කරන්න">ඔබගේ ඇණවුම යොමු කරන්න</span>
+                Place Your Order
+            </h2>
+            <p class="section-subtitle" data-si="පහසුවෙන් ඔබගේ ඇණවුම යොමු කරන්න" data-en="Submit your order easily">Submit your order easily</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="order-container fade-in">
+            <form id="orderForm" onsubmit="submitOrder(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-si="ඔබගේ නම" data-en="Your Name">Your Name</label>
+                        <input type="text" id="orderName" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label data-si="දුරකථන අංකය" data-en="Phone Number">Phone Number</label>
+                        <input type="tel" id="orderPhone" required placeholder="07X XXX XXXX">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-si="ලිපිනය" data-en="Address">Address</label>
+                    <input type="text" id="orderAddress" required placeholder="Your delivery address">
+                </div>
+                <div class="form-group">
+                    <label data-si="ඇණවුම් විස්තර" data-en="Order Details">Order Details</label>
+                    <textarea id="orderDetails" required placeholder="Please list the items you want to order..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-si="ඇණවුම යොමු කරන්න" data-en="Submit Order via WhatsApp">Submit Order via WhatsApp</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header fade-in">
+            <span class="section-label" data-si="අප හා සම්බන්ධ වන්න" data-en="CONTACT US">CONTACT US</span>
+            <h2 class="section-title">
+                <span class="si" data-si="අප හා සම්බන්ධ වන්න">අප හා සම්බන්ධ වන්න</span>
+                Get In Touch
+            </h2>
+            <p class="section-subtitle" data-si="ඕනෑම ප්‍රශ්නයක් සඳහා අප හා සම්බන්ධ වන්න" data-en="Contact us for any inquiries">Contact us for any inquiries</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="contact-grid fade-in">
+            <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                <h3 data-si="දුරකථන අංකය" data-en="Phone Number">Phone Number</h3>
+                <a href="tel:+94725018517" id="contactPhone">072 501 8517</a>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                <h3 data-si="WhatsApp" data-en="WhatsApp">WhatsApp</h3>
+                <a href="https://wa.me/94725018517" target="_blank" id="contactWhatsapp">072 501 8517</a>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon"><i class="fab fa-facebook-f"></i></div>
+                <h3 data-si="Facebook" data-en="Facebook">Facebook</h3>
+                <a href="https://www.facebook.com/profile.php?id=61590598074743" target="_blank" id="contactFacebook">Themparaduwa</a>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <h3 data-si="ස්ථානය" data-en="Location">Location</h3>
+                <p data-si="මාර්ගගත සේවාව" data-en="Online Service">Online Service</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                <h3 data-si="වේලාව" data-en="Hours">Hours</h3>
+                <p data-si="සඳුදා - ඉරිදා: 8 AM - 8 PM" data-en="Mon - Sun: 8 AM - 8 PM">Mon - Sun: 8 AM - 8 PM</p>
+            </div>
+            <div class="contact-card">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <h3 data-si="ඊමේල්" data-en="Email">Email</h3>
+                <a href="mailto:themparaduwa@gmail.com">themparaduwa@gmail.com</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>තෙම්පරාදුව | Themparaduwa</h3>
+                <p data-si="රසට කන්න ආස ඔබ වෙනුවෙන්ම. ශ්‍රී ලාංකික ගෘහස්ථ ආහාරවල සැබෑ රසය ඔබ වෙත ගෙන එමු." data-en="Delicious homemade Sri Lankan flavors made with love. We bring you the authentic taste of Sri Lankan homemade cuisine.">
+                    Delicious homemade Sri Lankan flavors made with love. We bring you the authentic taste of Sri Lankan homemade cuisine.
+                </p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/profile.php?id=61590598074743" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/94725018517" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="tel:+94725018517"><i class="fas fa-phone-alt"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4 data-si="ඉක්මන් සබැඳි" data-en="Quick Links">Quick Links</h4>
+                <ul>
+                    <li><a href="#home" data-si="මුල් පිටුව" data-en="Home">Home</a></li>
+                    <li><a href="#about" data-si="අපි ගැන" data-en="About">About</a></li>
+                    <li><a href="#menu" data-si="මෙනුව" data-en="Menu">Menu</a></li>
+                    <li><a href="#order" data-si="ඇණවුම්" data-en="Order">Order</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4 data-si="සේවා" data-en="Services">Services</h4>
+                <ul>
+                    <li><a href="#catering" data-si="කේටරිං" data-en="Catering">Catering</a></li>
+                    <li><a href="#menu" data-si="ආහාර ඇණවුම්" data-en="Food Orders">Food Orders</a></li>
+                    <li><a href="#contact" data-si="විශේෂ ඇණවුම්" data-en="Special Orders">Special Orders</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4 data-si="වෙනත්" data-en="More">More</h4>
+                <ul>
+                    <li><a href="#gallery" data-si="ගැලරිය" data-en="Gallery">Gallery</a></li>
+                    <li><a href="#contact" data-si="සම්බන්ධතා" data-en="Contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 තෙම්පරාදුව | Themparaduwa. <span data-si="සියලුම හිමිකම් ඇත." data-en="All rights reserved.">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/94725018517" class="floating-btn whatsapp" target="_blank" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+94725018517" class="floating-btn phone" title="Call Now">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <!-- Admin Trigger -->
+    <button class="admin-trigger" id="adminTrigger" title="Admin Panel" onclick="openAdmin()">
+        <i class="fas fa-cog"></i>
+    </button>
+
+    <!-- Login Modal -->
+    <div class="login-modal" id="loginModal">
+        <div class="login-box">
+            <i class="fas fa-lock" style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"></i>
+            <h3 data-si="පරිපාලක පුවරුව" data-en="Admin Panel">Admin Panel</h3>
+            <p data-si="කරුණාකර ඔබගේ මුරපදය ඇතුළත් කරන්න" data-en="Please enter your password">Please enter your password</p>
+            <input type="password" id="adminPassword" placeholder="••••" maxlength="4">
+            <div class="login-error" id="loginError" data-si="වැරදි මුරපදය! නැවත උත්සාහ කරන්න." data-en="Incorrect password! Please try again.">Incorrect password! Please try again.</div>
+            <button class="admin-btn" style="width: 100%; margin-top: 1rem;" onclick="checkPassword()">
+                <span data-si="පිවිසෙන්න" data-en="Login">Login</span>
+            </button>
+            <button class="admin-btn admin-btn-secondary" style="width: 100%; margin-top: 0.5rem;" onclick="closeLogin()">
+                <span data-si="අවලංගු කරන්න" data-en="Cancel">Cancel</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div class="admin-overlay" id="adminOverlay">
+        <div class="admin-panel">
+            <div class="admin-header">
+                <h2><i class="fas fa-cog"></i> <span data-si="පරිපාලක පුවරුව" data-en="Admin Dashboard">Admin Dashboard</span></h2>
+                <button class="admin-close" onclick="closeAdmin()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="admin-nav">
+                <button class="admin-nav-btn active" data-tab="menu" data-si="මෙනුව" data-en="Menu">Menu</button>
+                <button class="admin-nav-btn" data-tab="home" data-si="මුල් පිටුව" data-en="Homepage">Homepage</button>
+                <button class="admin-nav-btn" data-tab="about" data-si="අපි ගැන" data-en="About">About</button>
+                <button class="admin-nav-btn" data-tab="contact" data-si="සම්බන්ධතා" data-en="Contact">Contact</button>
+                <button class="admin-nav-btn" data-tab="gallery" data-si="ගැලරිය" data-en="Gallery">Gallery</button>
+                <button class="admin-nav-btn" data-tab="catering" data-si="කේටරිං" data-en="Catering">Catering</button>
+            </div>
+            <div class="admin-body">
+                <!-- Menu Management -->
+                <div class="admin-section active" id="admin-menu">
+                    <h3 style="color: var(--gold); margin-bottom: 1.5rem;"><span data-si="මෙනු කළමනාකරණය" data-en="Menu Management">Menu Management</span></h3>
+                    <form class="admin-form" id="addMenuForm" onsubmit="addMenuItem(event)">
+                        <div class="admin-form-row">
+                            <div class="admin-form-group">
+                                <label data-si="සිංහල නම" data-en="Sinhala Name">Sinhala Name</label>
+                                <input type="text" id="newItemSi" required>
+                            </div>
+                            <div class="admin-form-group">
+                                <label data-si="ඉංග්‍රීසි නම" data-en="English Name">English Name</label>
+                                <input type="text" id="newItemEn" required>
+                            </div>
+                        </div>
+                        <div class="admin-form-row">
+                            <div class="admin-form-group">
+                                <label data-si="වර්ගය" data-en="Category">Category</label>
+                                <select id="newItemCategory">
+                                    <option value="paste">Chili Paste</option>
+                                    <option value="cutlet">Cutlets</option>
+                                    <option value="roll">Rolls</option>
+                                    <option value="sandwich">Sandwiches</option>
+                                </select>
+                            </div>
+                            <div class="admin-form-group">
+                                <label data-si="මිල" data-en="Price">Price</label>
+                                <input type="text" id="newItemPrice" placeholder="Rs. 500" required>
+                            </div>
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="විස්තරය" data-en="Description">Description</label>
+                            <textarea id="newItemDesc" rows="2"></textarea>
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="රූප URL" data-en="Image URL">Image URL</label>
+                            <input type="text" id="newItemImage" placeholder="https://...">
+                        </div>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                            <button type="submit" class="admin-btn"><i class="fas fa-plus"></i> <span data-si="එකතු කරන්න" data-en="Add Item">Add Item</span></button>
+                            <button type="button" class="admin-btn admin-btn-secondary" onclick="saveAllData()"><i class="fas fa-save"></i> <span data-si="සුරකින්න" data-en="Save All">Save All</span></button>
+                            <button type="button" class="admin-btn admin-btn-danger" onclick="resetAllData()"><i class="fas fa-undo"></i> <span data-si="නැවත සකසන්න" data-en="Reset">Reset</span></button>
+                        </div>
+                    </form>
+                    <div style="margin-top: 2rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 1rem;"><span data-si="පවතින අයිතම" data-en="Existing Items">Existing Items</span></h4>
+                        <div style="overflow-x: auto;">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th data-si="රූපය" data-en="Image">Image</th>
+                                        <th data-si="නම" data-en="Name">Name</th>
+                                        <th data-si="වර්ගය" data-en="Category">Category</th>
+                                        <th data-si="මිල" data-en="Price">Price</th>
+                                        <th data-si="ක්‍රියා" data-en="Actions">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="adminMenuTable"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Homepage Settings -->
+                <div class="admin-section" id="admin-home">
+                    <h3 style="color: var(--gold); margin-bottom: 1.5rem;"><span data-si="මුල් පිටුව සැකසුම්" data-en="Homepage Settings">Homepage Settings</span></h3>
+                    <form class="admin-form" onsubmit="saveHomeSettings(event)">
+                        <div class="admin-form-group">
+                            <label data-si="මුල් පිටුව ශීර්ෂය (සිංහල)" data-en="Homepage Title (Sinhala)">Homepage Title (Sinhala)</label>
+                            <input type="text" id="homeTitleSi" value="තෙම්පරාදුව">
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="මුල් පිටුව ශීර්ෂය (ඉංග්‍රීසි)" data-en="Homepage Title (English)">Homepage Title (English)</label>
+                            <input type="text" id="homeTitleEn" value="Themparaduwa">
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="ටැග්ලයින් (සිංහල)" data-en="Tagline (Sinhala)">Tagline (Sinhala)</label>
+                            <input type="text" id="homeTaglineSi" value="රසට කන්න ආස ඔබ වෙනුවෙන්ම">
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="ටැග්ලයින් (ඉංග්‍රීසි)" data-en="Tagline (English)">Tagline (English)</label>
+                            <input type="text" id="homeTaglineEn" value="Delicious homemade Sri Lankan flavors made with love">
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="බැනර් පසුබිම් URL" data-en="Banner Background URL">Banner Background URL</label>
+                            <input type="text" id="homeBannerUrl" value="https://images.unsplash.com/photo-1547592180-85f173990554?w=1920&q=80">
+                        </div>
+                        <button type="submit" class="admin-btn"><i class="fas fa-save"></i> <span data-si="සුරකින්න" data-en="Save">Save</span></button>
+                    </form>
+                </div>
+
+                <!-- About Settings -->
+                <div class="admin-section" id="admin-about">
+                    <h3 style="color: var(--gold); margin-bottom: 1.5rem;"><span data-si="අපි ගැන සැකසුම්" data-en="About Settings">About Settings</span></h3>
+                    <form class="admin-form" onsubmit="saveAboutSettings(event)">
+                        <div class="admin-form-group">
+                            <label data-si="විස්තරය (සිංහල)" data-en="Description (Sinhala)">Description (Sinhala)</label>
+                            <textarea id="aboutDescSi" rows="4">තෙම්පරාදුව යනු ශ්‍රී ලාංකික ගෘහස්ථ ආහාරවල සැබෑ රසය ඔබ වෙත ගෙන එන සම්ප්‍රදායික ආහාර ව්‍යාපාරයකි.</textarea>
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="විස්තරය (ඉංග්‍රීසි)" data-en="Description (English)">Description (English)</label>
+                            <textarea id="aboutDescEn" rows="4">Themparaduwa is a traditional food business that brings you the authentic taste of Sri Lankan homemade cuisine.</textarea>
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="රූප URL" data-en="Image URL">Image URL</label>
+                            <input type="text" id="aboutImageUrl" value="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80">
+                        </div>
+                        <button type="submit" class="admin-btn"><i class="fas fa-save"></i> <span data-si="සුරකින්න" data-en="Save">Save</span></button>
+                    </form>
+                </div>
+
+                <!-- Contact Settings -->
+                <div class="admin-section" id="admin-contact">
+                    <h3 style="color: var(--gold); margin-bottom: 1.5rem;"><span data-si="සම්බන්ධතා සැකසුම්" data-en="Contact Settings">Contact Settings</span></h3>
+                    <form class="admin-form" onsubmit="saveContactSettings(event)">
+                        <div class="admin-form-row">
+                            <div class="admin-form-group">
+                                <label data-si="දුරකථන අංකය" data-en="Phone Number">Phone Number</label>
+                                <input type="text" id="contactPhoneInput" value="0725018517">
+                            </div>
+                            <div class="admin-form-group">
+                                <label data-si="WhatsApp අංකය" data-en="WhatsApp Number">WhatsApp Number</label>
+                                <input type="text" id="contactWhatsappInput" value="0725018517">
+                            </div>
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="Facebook URL" data-en="Facebook URL">Facebook URL</label>
+                            <input type="text" id="contactFacebookInput" value="https://www.facebook.com/profile.php?id=61590598074743">
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="ස්ථානය" data-en="Location">Location</label>
+                            <input type="text" id="contactLocationInput" value="Online Service">
+                        </div>
+                        <button type="submit" class="admin-btn"><i class="fas fa-save"></i> <span data-si="සුරකින්න" data-en="Save">Save</span></button>
+                    </form>
+                </div>
+
+                <!-- Gallery Settings -->
+                <div class="admin-section" id="admin-gallery">
+                    <h3 style="color: var(--gold); margin-bottom: 1.5rem;"><span data-si="ගැලරිය කළමනාකරණය" data-en="Gallery Management">Gallery Management</span></h3>
+                    <form class="admin-form" onsubmit="addGalleryImage(event)">
+                        <div class="admin-form-group">
+                            <label data-si="රූප URL" data-en="Image URL">Image URL</label>
+                            <input type="text" id="galleryImageUrl" required>
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="ශීර්ෂය" data-en="Title">Title</label>
+                            <input type="text" id="galleryImageTitle">
+                        </div>
+                        <button type="submit" class="admin-btn"><i class="fas fa-plus"></i> <span data-si="රූපය එකතු කරන්න" data-en="Add Image">Add Image</span></button>
+                    </form>
+                    <div style="margin-top: 2rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 1rem;"><span data-si="පවතින රූප" data-en="Existing Images">Existing Images</span></h4>
+                        <div id="adminGalleryList" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem;"></div>
+                    </div>
+                </div>
+
+                <!-- Catering Settings -->
+                <div class="admin-section" id="admin-catering">
+                    <h3 style="color: var(--gold); margin-bottom: 1.5rem;"><span data-si="කේටරිං සැකසුම්" data-en="Catering Settings">Catering Settings</span></h3>
+                    <form class="admin-form" onsubmit="saveCateringSettings(event)">
+                        <div class="admin-form-group">
+                            <label data-si="ශීර්ෂය (සිංහල)" data-en="Title (Sinhala)">Title (Sinhala)</label>
+                            <input type="text" id="cateringTitleSi" value="සියළුම උත්සව අවස්ථාවන් සඳහා කෑම ඔඩර් බාර ගනු ලැබේ">
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="ශීර්ෂය (ඉංග්‍රීසි)" data-en="Title (English)">Title (English)</label>
+                            <input type="text" id="cateringTitleEn" value="We accept food orders for all kinds of events and special occasions.">
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="විස්තරය (සිංහල)" data-en="Description (Sinhala)">Description (Sinhala)</label>
+                            <textarea id="cateringDescSi" rows="3">විවාහ මංගල්‍ය, උපන්දින සාද, ආගමික උත්සව සහ වෙනත් සියලුම විශේෂ අවස්ථාවන් සඳහා අපගේ ආහාර සේවාවන් ලබා දෙමු.</textarea>
+                        </div>
+                        <div class="admin-form-group">
+                            <label data-si="විස්තරය (ඉංග්‍රීසි)" data-en="Description (English)">Description (English)</label>
+                            <textarea id="cateringDescEn" rows="3">We provide our food services for weddings, birthday parties, religious festivals, and all other special occasions.</textarea>
+                        </div>
+                        <button type="submit" class="admin-btn"><i class="fas fa-save"></i> <span data-si="සුරකින්න" data-en="Save">Save</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Saved successfully!</span>
+    </div>
+'''
+
+# Append to file
+with open('/mnt/agents/output/themparaduwa_website.html', 'a', encoding='utf-8') as f:
+    f.write(body_part1)
+
+print(f"Body part 1 appended: {len(body_part1)} chars")
